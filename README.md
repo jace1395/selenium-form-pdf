@@ -21,7 +21,7 @@ Installation
 Clone this repository:
 
 Bash
-git clone https://github.com/yourusername/selenium-form-pdf.git
+git clone [https://github.com/jace1395/selenium-form-pdf.git](https://github.com/jace1395/selenium-form-pdf/)
 Navigate to the project directory.
 
 Ensure you have the latest version of Google Chrome installed.
